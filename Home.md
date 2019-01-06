@@ -6,7 +6,7 @@ Este repositorio contiene los siguientes ficheros:
 
 * PRACTICA2: pdf generado con R Markdown con el código y las respuestas a las preguntas.
 
-* PRA2.rmd: código en R.
+* PRACTICA2.rmd: código en R.
 
 * winequality-red.csv: fichero csv con los datos originales.
 
